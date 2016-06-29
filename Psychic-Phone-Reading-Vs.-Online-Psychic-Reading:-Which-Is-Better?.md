@@ -1,0 +1,21 @@
+When it comes to psychic reading people are more concerned about getting as much accurate reading as possible. That’s why they tend to compare different psychic reading methods expressing positive reviews about one while painting other as a total failure. However the fact is not all methods are suitable to a person or for that matter to a psychic itself. You must not forget that may methods have been developed recently after the industrial revolution started spreading its roots everywhere. The first notable method was psychic phone reading which sort of developed into a phenomenon in the late 1970s till 1990s. Then the internet and World Wide Web was introduced in late 1990s, connecting people all over the globe in real time. This allowed professional readers to provide online psychic reading to customers. 
+
+The truth is every psychic reading method has evolved with time and technology so in essence none of the methods are a total failure or complete success. Each method has its own advantages and disadvantages. For example a love marriage reading is more effective if done in person with your partner. But it is better to do it via email if you are asking about a cheating partner since email is the safest way to communicate with a psychic without raising any suspicion. Let’s see the differences between online psychic reading and psychic phone reading. 
+
+# Psychic Phone Reading
+This is relatively old method; the psychic phone reading usually proceeds with on appointed time for the duration which you have purchased. On an average it would last for 30 minutes. It usually begins with the psychic asking personal details like callers name, birth date etc. Then the caller can proceed with the questions, usually five questions can be asked in a 30 minute call on broad topics like love marriage reading. 
+
+Most people feel comfortable speaking on the phone and that’s why they prefer psychic phone reading. Secondly you can get answers immediately in case of a phone reading unlike email reading which takes usually 24 to 48 business hours (sometimes 72 hours) to get answers. Research has shown that people feel more comfortable expressing their feelings verbally hence psychic phone reading still accounts for more than 80% of psychic readings every year. 
+
+It also offers a certain level of privacy and protects your identity. At the same time it also exposes you to fraud since the identity of the psychic also remains protected. There are some companies running psychic phone reading call centers catering thousands of customers every day. Although not all of them are frauds, getting accurate and more personalized reading is impossible in this case. 
+
+# Online Psychic Reading 
+
+Online psychic reading can be further divided into email, chatting and video conference readings. Email and chatting are most popular method, while some psychics offer video call readings they are not very popular. The major concern with email reading is that you get answers after 24 to 48 business hours. Although online chatting can provide immediate answers, you need considerable typing speed to keep up with the readings. 
+
+Many psychics who lack the knack of writing avoid providing online psychic reading. But those who prefer privacy and want to communicate on delicate topics like love marriage reading prefer these methods. In terms of cost, all methods are relatively expensive with little or no difference. 
+
+However chances of fraud are highest in case of online psychic reading compared to any other type of reading. In 90% cases people might be chatting or emailing with all but a scammer telling them about their personal life. Many incidents are reported every day where someone is scammed under the pretext of offering best online reading for a fair price.   
+
+# In Conclusion 
+So the bottom-line is you need to choose a method depending your perception and personality. The data however shows that nearly 80% of the customers prefer psychic phone reading over all other methods. The second most popular method remains consulting psychics face to face in their offices itself. The truth is if you consult a truly professional and experienced psychic you will get most accurate readings regardless of the method you use. So just make sure that you are consulting the right psychic and not a swindler.     
